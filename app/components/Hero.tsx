@@ -140,7 +140,7 @@ export default function Hero() {
         variants={containerVariants}
         initial="hidden"
         animate="visible"
-        className="relative z-10 section-container text-center max-w-4xl"
+        className="relative z-10 section-container text-center max-w-4xl pt-28 md:pt-32 lg:pt-36"
       >
         {/* Badge */}
         <motion.div variants={itemVariants} className="mb-8">

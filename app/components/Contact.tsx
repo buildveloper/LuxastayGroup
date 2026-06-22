@@ -123,7 +123,7 @@ export default function Contact() {
                   <p className="text-sm font-medium text-cream/80 mb-1">
                     Phone
                   </p>
-                  <p className="text-sm text-cream/50">+1 (555) 000-0000</p>
+                  <p className="text-sm text-cream/50">+234 708 743 1760</p>
                 </div>
               </div>
 

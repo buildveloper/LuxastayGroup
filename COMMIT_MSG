@@ -1,6 +1,6 @@
-Updated industries card readability and contact details
+Fixed navbar overlap on desktop and updated phone number
 
-- Brightened industries card text and background contrast
-- Updated contact: location, phone, and email
+- Added pt-28/pt-32/pt-36 padding to hero content to prevent badge/navbar overlap
+- Updated phone number to +234 708 743 1760
 
 Co-authored-by: CommandCodeBot <noreply@commandcode.ai>
