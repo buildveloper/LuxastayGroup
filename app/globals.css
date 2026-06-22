@@ -1,0 +1,155 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;0,800;1,400;1,500&family=Inter:wght@300;400;500;600;700&display=swap');
+
+@layer base {
+  * {
+    @apply border-white/5;
+  }
+
+  html {
+    scroll-behavior: smooth;
+  }
+
+  body {
+    @apply bg-burgundy-primary text-cream font-sans antialiased;
+  }
+
+  ::selection {
+    @apply bg-gold-primary/30 text-white;
+  }
+
+  ::-webkit-scrollbar {
+    @apply w-2;
+  }
+
+  ::-webkit-scrollbar-track {
+    @apply bg-burgundy-deeper;
+  }
+
+  ::-webkit-scrollbar-thumb {
+    @apply bg-gold-primary/30 rounded-full hover:bg-gold-primary/50 transition-colors;
+  }
+}
+
+@layer components {
+  .section-container {
+    @apply max-w-7xl mx-auto px-4 sm:px-6 lg:px-8;
+  }
+
+  .section-padding {
+    @apply py-20 md:py-28 lg:py-32;
+  }
+
+  .section-title {
+    @apply text-3xl md:text-4xl lg:text-5xl font-serif font-bold text-center;
+  }
+
+  .gold-text {
+    @apply text-transparent bg-clip-text bg-gold-gradient;
+  }
+
+  .gold-border {
+    @apply border border-gold-primary/30;
+  }
+
+  .gold-glow {
+    box-shadow: 0 0 30px rgba(206, 161, 67, 0.15),
+                0 0 60px rgba(206, 161, 67, 0.05);
+  }
+
+  .gold-btn {
+    @apply relative inline-flex items-center justify-center px-8 py-3.5 
+           bg-gold-gradient text-burgundy-deeper font-semibold rounded-sm
+           transition-all duration-300 overflow-hidden;
+  }
+
+  .gold-btn:hover {
+    @apply shadow-lg;
+    box-shadow: 0 4px 25px rgba(206, 161, 67, 0.4);
+    transform: translateY(-2px);
+  }
+
+  .gold-btn::after {
+    content: '';
+    @apply absolute inset-0 opacity-0 transition-opacity duration-300;
+    background: linear-gradient(135deg, #DBAF5A, #C87D4E, #DBAF5A);
+  }
+
+  .gold-btn:hover::after {
+    @apply opacity-100;
+  }
+
+  .gold-btn span {
+    @apply relative z-10;
+  }
+
+  .outline-btn {
+    @apply relative inline-flex items-center justify-center px-8 py-3.5 
+           border border-gold-primary/50 text-gold-primary font-semibold rounded-sm
+           transition-all duration-300 overflow-hidden;
+  }
+
+  .outline-btn:hover {
+    @apply border-gold-primary shadow-lg;
+    box-shadow: 0 4px 25px rgba(206, 161, 67, 0.2);
+    transform: translateY(-2px);
+  }
+
+  .outline-btn::before {
+    content: '';
+    @apply absolute inset-0 bg-gold-primary/10 opacity-0 transition-opacity duration-300;
+  }
+
+  .outline-btn:hover::before {
+    @apply opacity-100;
+  }
+
+  .outline-btn span {
+    @apply relative z-10;
+  }
+
+  .card-hover {
+    @apply transition-all duration-500 ease-out;
+  }
+
+  .card-hover:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 20px 60px rgba(206, 161, 67, 0.12);
+    border-color: rgba(206, 161, 67, 0.4);
+  }
+
+  .input-field {
+    @apply w-full px-4 py-3.5 bg-white/5 border border-white/10 rounded-sm
+           text-cream placeholder:text-cream/30
+           focus:outline-none focus:border-gold-primary/50 focus:bg-white/[0.07]
+           transition-all duration-300;
+  }
+
+  .text-gradient-gold {
+    @apply text-transparent bg-clip-text bg-gold-gradient;
+  }
+}
+
+@layer utilities {
+  .text-balance {
+    text-wrap: balance;
+  }
+}
+
+/* Smooth scroll behavior via CSS */
+@media (prefers-reduced-motion: no-preference) {
+  html {
+    scroll-behavior: smooth;
+  }
+}
+
+/* Subtle background pattern */
+.bg-pattern {
+  background-image: 
+    radial-gradient(ellipse at 20% 50%, rgba(206, 161, 67, 0.03) 0%, transparent 50%),
+    radial-gradient(ellipse at 80% 20%, rgba(206, 161, 67, 0.02) 0%, transparent 50%),
+    radial-gradient(ellipse at 50% 80%, rgba(185, 111, 62, 0.03) 0%, transparent 50%);
+}
