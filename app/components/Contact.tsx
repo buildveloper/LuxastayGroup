@@ -111,7 +111,7 @@ export default function Contact() {
                   <p className="text-sm font-medium text-cream/80 mb-1">
                     Location
                   </p>
-                  <p className="text-sm text-cream/50">Global Operations</p>
+                  <p className="text-sm text-cream/50">40 Ring Road Imiringi, Bayelsa State</p>
                 </div>
               </div>
 

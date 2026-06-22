@@ -87,7 +87,7 @@ function IndustryCard({
       </h3>
 
       {/* Description */}
-      <p className="text-cream/50 text-sm leading-relaxed group-hover:text-cream/60 transition-colors duration-500">
+      <p className="text-cream/80 text-sm leading-relaxed group-hover:text-cream transition-colors duration-500">
         {description}
       </p>
     </motion.div>
